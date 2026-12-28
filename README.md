@@ -4,6 +4,7 @@ Obsidian Portable Repository
 
 ## Official Obsidian Version Changelog
 
+- [Obsidian For Windows - 1.16.2](https://obsidian.md/changelog/2026-12-22-desktop-v1.16.2/)</li>
 - [Obsidian For Windows - 1.13.7](https://obsidian.md/changelog/2026-08-12-desktop-v1.13.7/)</li>
 - [Obsidian For Windows - 1.11.5](https://obsidian.md/changelog/2026-01-20-desktop-v1.11.5/)</li>
 - [Obsidian For Windows - 1.9.12](https://obsidian.md/changelog/2025-08-26-desktop-v1.9.12/)</li>
